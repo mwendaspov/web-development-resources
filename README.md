@@ -216,6 +216,7 @@ A curated collection of essential tools, libraries, and resources for web develo
 ### Accessibility
 - **[WebAIM](https://webaim.org/)** - Web accessibility info
 - **[WCAG Guidelines](https://www.w3.org/WAI/WCAG21/quickref/)** - Accessibility standards
+- **[Prism](https://thamaraiselvans2005.github.io/prism/)** - Interactive exercise for checking translated button labels at larger text sizes
 
 ---
 
